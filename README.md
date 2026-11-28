@@ -1,4 +1,4 @@
-# 📚 BiblioHub - Modern Library Management System
+ 📚 BiblioHub - Modern Library Management System
 
 A full-stack, enterprise-ready **Library Management System** built with **Spring Boot 4**, **Java 25**, **Spring Data JPA**, **MySQL**, **H2 (Test)**, **Swagger / OpenAPI 3**, and a responsive modern Web UI.
 
